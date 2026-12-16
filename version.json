@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/Xooize/inventaris-kurikulum-updates/releases/download/v1.0.8_InventarisKurikulumYAJ/InventarisKurikulumYAJ-1.0.8.exe",
+  "version": "1.0.9",
+  "url": "https://github.com/Xooize/inventaris-kurikulum-updates/releases/download/v1.0.9_InventarisKurikulumYAJ/InventarisKurikulumYAJ-1.0.9.exe",
   "size": 90234880,
-  "notes": "Menambahkan fitur auto login, Peminjaman Lab, Fitur pembaruan manual"
+  "notes": "Menambahkan fitur auto login, Peminjaman Lab, Fitur pembaruan manual (FIX)"
 }
