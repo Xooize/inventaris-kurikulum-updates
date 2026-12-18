@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "url": "https://github.com/Xooize/inventaris-kurikulum-updates/releases/download/v1.0.10_InventarisKurikulumYAJ/InventarisKurikulumYAJ-1.0.10.exe",
-  "size": 90247168,
-  "notes": "Minor update:\n- Fix teks judul laporan yang tidak simetris\n- Menghapus tombol Export CSV di Laporan (sudah tersedia di Jasper Report)"
+  "version": "1.0.11",
+  "url": "https://github.com/Xooize/inventaris-kurikulum-updates/releases/download/v1.0.11_InventarisKurikulumYAJ/InventarisKurikulumYAJ-1.0.11.exe",
+  "size": 90255360,
+  "notes": "Minor update:\n- Nambahin status di Peminjaman Lab\n- Nambahin Laporan japer Peminjaman Lab"
 }
