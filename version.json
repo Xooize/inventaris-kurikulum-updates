@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "url": "https://github.com/Xooize/inventaris-kurikulum-updates/releases/download/v1.0.11_InventarisKurikulumYAJ/InventarisKurikulumYAJ-1.0.11.exe",
+  "version": "1.1.1",
+  "url": "https://github.com/Xooize/inventaris-kurikulum-updates/releases/download/v1.1.1_InventarisKurikulumYAJ/InventarisKurikulumYAJ-1.1.1.exe",
   "size": 90255360,
-  "notes": "Minor update:\n- Nambahin status di Peminjaman Lab\n- Nambahin Laporan japer Peminjaman Lab"
+  "notes": "Minor update:\n- Tombol ubah dan hapus gak berfungsi ketika statusnya selesai di Peminjaman Lab"
 }
